@@ -4,6 +4,11 @@ This design connects different time zones—local, San Francisco, and Beijing—
 I also used nested squares in this design to add depth to each cell, with three layers representing the hour, minute, and second. It’s a clean and simple way to display time across different zones. I was inspired by Josef Albers' “Folio of Nine (9) Screen Prints, 1977”, which focused on simple, geometric designs using nested squares and how the colors interact with each other. 
 ![image](https://github.com/user-attachments/assets/61b5791c-43bf-495f-8329-f42b3d48c6f1)
 
+***
+
+![clock](https://github.com/user-attachments/assets/948990ae-ee31-4418-8224-55ac7028f9bb)
+
+
 
 # Reading 
 
