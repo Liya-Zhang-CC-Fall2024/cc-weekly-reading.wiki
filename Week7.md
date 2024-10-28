@@ -7,6 +7,9 @@ Their approach shows how data can capture something deeply human, and I’m wond
 
 
 ![mobs-feelings-big](https://github.com/user-attachments/assets/7e035538-73dd-4248-b371-aaa8e6cd1618)
+
+***
+
 ![sentence-big (1)](https://github.com/user-attachments/assets/aa2c2669-2015-4ba7-a0f6-73c00db07708)
 
 Harris, Jonathan, and Sep Kamvar. We Feel Fine. Jjh.org, 2006,[ https://jjh.org/we-feel-fine](https://jjh.org/we-feel-fine).
