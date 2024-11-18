@@ -6,7 +6,6 @@ This reminds me of Aaron Koblin’s Flight Patterns and Laurie Frick’s Data Se
 ![frickbits_3_iphone6_web](https://github.com/user-attachments/assets/4410c245-d59a-4fc2-b5fb-aebfdf4b7716)Frick, Laurie. "Data Selfie." Accessed November 18, 2024. https://www.frickbits.com/.
 ![flight Patterns](https://github.com/user-attachments/assets/65456ac6-c932-4ccf-b79c-5c567489d23d)
 
-Koblin, Aaron. Flight Patterns. Accessed November 18, 2024. https://www.artic.edu/artworks/213139/flight-patterns.
-
+Koblin, Aaron. Flight Patterns. Accessed November 18, 2024. https://www.aaronkoblin.com/work/flightpatterns/.
 
 But unlike these projects, which celebrate creativity and personal expression, Excavating AI makes me think about the risks of oversimplifying people through data. It’s making me rethink our digital self-portrait project—how can we use data to show the richness of our identities without falling into the same traps as these AI systems? Maybe we can draw on Frick’s focus on personal stories or Koblin’s way of making the abstract feel alive, while also keeping Crawford and Paglen’s critical lens in mind. It’s a balance, but it feels like an important one to strike.
